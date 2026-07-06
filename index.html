@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shopify</title>
+    <link rel="shortcut icon" href="./icon/shopify.png" type="image/x-icon">
+      <script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body{
+    background-color: rgb(215, 215, 215);
+  }
+
+.field {
+ 
+  position: relative;
+  height: auto;
+  width: 500px;
+  
+  font-family: sans-serif;
+}
+
+.field input {
+  width: 100%;
+  /* margin-left: 2%; */
+  padding: 20px 12px 10px 21px; 
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  font-size: 25px;
+  transition: border 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+
+/* Focus */
+.field input:focus {
+  border-color: black;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.08);
+}
+
+/* Label */
+.field label {
+  position: absolute;
+  left: 22px;
+  top: 16px;
+  /* color: #888; */
+  font-size: 19px;
+  pointer-events: none;
+
+  
+
+  transition: all 0.25s ease;
+}
+
+/* Floating */
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label {
+  top: -2px;
+  font-size: 10px;
+  color: black;
+}
+
+.field button{
+  position: absolute;
+   left: 71%;
+   top: 16.5px;
+  font-size: 19px;
+}
+
+button a:hover{
+  background-color: rgb(62, 62, 62);
+}
+#img{
+  top: -13%;
+  width: 120%;
+object-fit: cover;
+  position: relative;
+}
+#start{
+  display: none;
+}
+
+
+#carousel::-webkit-scrollbar{
+  display: none;
+}
+
+#group{
+  padding-right: 0.5rem;
+    display: flex;
+  gap: 0.5em; /* 👈 reduce this safely */
+  align-items: center;
+  justify-content: center;
+  animation: spin 10s linear infinite;
+}
+.card{
+  text-align: center;
+  flex: 0 0 5em;
+  
+  font-size: 3rem;
+}
+.card img{
+  
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  from{
+    translate: 0;
+  }
+
+  to{
+    translate: -100%;
+  }
+  
+}
+
+
+/* #smarte{
+
+ display: grid;
+ gap: 20px;
+
+} */
+
+
+
+.built{
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+/* width: 93vw; */
+
+}
+#tools{
+width: 30vw;
+}
+
+.field-2{
+  position: relative;
+  height: auto;
+  width: 500px;
+  
+  font-family: sans-serif;
+}
+
+
+.field-2 input {
+  width: 100%;
+  /* margin-left: 2%; */
+  padding: 10px; 
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  font-size: 25px;
+  transition: border 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+
+/* Focus */
+.field-2 input:focus {
+  border-color: black;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.08);
+}
+
+/* Label */
+.field-2 label {
+  position: absolute;
+  left: 22px;
+  top: 16px;
+  /* color: #888; */
+  font-size: 19px;
+  pointer-events: none;
+
+  
+
+  transition: all 0.25s ease;
+}
+
+/* Floating */
+.field-2 input:focus + label,
+.field-2 input:not(:placeholder-shown) + label {
+  top: 3px;
+  font-size: 10px;
+  color: black;
+}
+
+.field-2 button{
+  
+  position: absolute;
+   left: 71%;
+   top: 16.5px;
+  font-size: 19px;
+}
+
+button a:hover{
+  background-color: rgb(62, 62, 62);
+}
+
+.answer{
+  display: none;
+  /* max-height: 0; */
+  overflow: hidden;
+ transition: max-height 0.3s ease;
+  color: white; 
+  transition: all 0.3s ease;
+}
+.item.active .answer {
+    display: block;
+  max-height: auto;
+  }
+
+
+.question img{
+  width: 3.5%;
+}
+
+.item.active .plus {
+  transform: rotate(45deg); 
+}
+
+#team{
+  color: #888;
+}
+
+#team:hover{
+  color: white;
+}
+
+
+@media (max-width:1200px) {
+  #phone{
+  display: grid;
+  
+  grid-template-columns: repeat(2,1fr);
+}
+
+#phone img{
+  width: 55px; 
+    height: auto;
+    display: block;
+}
+
+
+}
+
+
+@media (max-width:1024px) {
+
+.question img{
+margin-left: 2%;
+  width: 4%;
+}
+
+#tools {
+  width: 100%;
+}
+
+
+.built{
+  padding-left:20px ;
+  padding-right: 20px;
+ display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+
+ #img{
+  top: 5%;
+  height: auto;
+  width: 110%;
+object-fit: cover;
+ }
+
+#second{
+margin-top: 10px;
+
+
+}
+
+
+#button{
+  font-size: 115%;
+  /* font-weight: 0; */
+  text-decoration: underline;
+  background-color:  rgb(215, 215, 215);
+  color: black;
+}
+
+ }
+
+
+ @media (max-width:850px) {
+
+
+.final img{
+  margin: 0 auto;
+}
+
+.final{ 
+  margin: 0 auto;
+  
+   width: 50%;
+  flex-direction: column;
+}
+
+#work a{
+ text-align: center;
+ width: 100%;
+  flex-direction: column;
+}
+
+.question img{
+  width: 6%;
+}
+
+.question span{
+  font-size: 18px;
+}
+
+.answer p{
+  font-size: 18px;
+}
+
+
+#phone{
+  display: grid;
+  
+  grid-template-columns: repeat(1,1fr);
+}
+
+
+
+#phone p{
+font-size: 16px;
+}
+#phone h1{
+font-size: 25px;
+}
+
+#p-text{
+  font-size: 18px;
+}
+
+#column{
+  
+  padding: 0 25px;
+  flex-direction: column;
+}
+
+
+#btn{
+  
+  transform: translate(-110%);
+}
+
+
+#p{
+  margin-top: 8%;
+}
+
+
+  .field-2{
+width:450px;
+
+  }
+
+  #h2{
+    font-size: 30px;
+  }
+
+.text{
+ 
+  font-size:75%;
+}
+
+  #first{
+    flex-direction: column;
+  }
+
+.field button{
+  position: relative;
+   /* left: 71%; */
+   top: 16.5px;
+  font-size: 19px;
+}
+.field-2 button{
+  position: relative;
+   /* left: 71%; */
+   top: 16.5px;
+  font-size: 19px;
+}
+#img{
+ left: -5%;
+}
+.field{
+  width: 420px;
+}
+.field button{
+
+transform: translate(-105%);
+  margin: 10px 0px;
+}
+#first h1{
+font-size: 40px;
+}
+
+#second{
+font-size: 22px;
+
+}
+
+#h1{
+  
+  width: auto;
+}
+
+
+ }
+
+@media (max-width:735px) {
+
+
+     #tools{
+  
+font-size: 17px;
+}
+  
+}
+
+@media (max-width:469px) {
+
+.answer p{
+  font-size: 13px;
+}
+
+  #h2{
+    font-size: 23px;
+  }
+
+    
+.field{
+  width: 300px;
+}
+  .field-2{
+width:350px;
+
+  }  
+
+ #h1{
+  font-size: 15px;
+ }
+
+.field button a{
+font-size: 18px;
+
+}
+
+#first h1{
+font-size: 40px;
+}
+
+
+  #first{
+    
+    font-size: 17px;
+    
+    margin-left: 4%;
+  }
+}
+
+</style>
+</head>
+<body >
+    
+  <div  class="flex justify-between mx-8 mt-16 mt-5 fixed top-0 left-0 right-0 lg:mx-28" style=" z-index: 99;" >
+<a href="#" class="w-48"><img src="./images/logo-color-white-bg.svg" class="w-28 block ">
+</a>
+<button class="" ><a id="button" href="#" class="font-sans text-xl bg-black text-white p-0 rounded-3xl font-medium lg:p-3 ">Start for free</a></button>
+
+
+  </div>
+
+
+
+
+
+<div  id="first"class="flex justify-between mx-8 mt-40  text-xl lg:mx-28" >
+
+<div class="header" >
+<h1 id="h1" class="text-6xl w-96">Start an online store for free </h1><br>
+<p class="w-11/12" style="color: #888;"> Shopify is the all-in-one platform to build, run, and grow your online boutique. Start free, then get 3 months for US$1/month</p>
+<br>
+ <div class="field">
+  <input type="text" placeholder=" " required>
+  <label>Enter your email address </label>
+  <button><a href="#" class="bg-black text-white p-4 rounded-3xl font-medium "> start free trial</a></button>
+</div>
+<br>
+<p class="w-11/12" style="color: #888;"> You agree to receive Shopify marketing emails.
+
+</p>
+
+</div>
+
+<div class="p-4">
+  <img src="./images/ae3bb5026b18f6e9246facb6adaba75e.webp" alt="" class="w-full max-w-2xl h-auto block  " id="img">
+
+</div>
+
+
+</div>
+
+<div class="mx-8 text-xl  lg:mx-28  md:text-2xl " id="second">
+
+  <h1>Powering millions of businesses worldwide</h1>
+</div>
+
+<div id="carousel" class="w-full flex overflow-hidden mt-7">
+  <div id="group">
+    <div class="card"><img src="./images/2075ad1e1e60e6fa121f54a1bfe4185c.svg" alt=""></div>
+    <div class="card"><img src="./images/4a6ab9bbbf33ac29cf1747e48492a14e.svg" alt=""></div>
+    <div class="card"><img src="./images/bb1480775c17a84b2787e71d4b8b5c72.svg" alt=""></div>
+    <div class="card"><img src="./images/d7d665c21caba6bf4e58aea093f60a0c.svg" alt=""></div>
+    <div class="card"><img src="./images/ea0fba11cd0b0a8221a77893385d4b6c.svg" alt=""></div>
+    
+    <div class="card"><img src="./images/f000a563db2c785b97ea90a1a2695c1e.svg" alt=""></div>
+    
+  </div>
+  <div aria-hidden="true" id="group">
+    <div class="card"><img src="./images/2075ad1e1e60e6fa121f54a1bfe4185c.svg" alt=""></div>
+    <div class="card"><img src="./images/4a6ab9bbbf33ac29cf1747e48492a14e.svg" alt=""></div>
+    <div class="card"><img src="./images/bb1480775c17a84b2787e71d4b8b5c72.svg" alt=""></div>
+    <div class="card"><img src="./images/d7d665c21caba6bf4e58aea093f60a0c.svg" alt=""></div>
+    <div class="card"><img src="./images/ea0fba11cd0b0a8221a77893385d4b6c.svg" alt=""></div>
+   <div class="card"><img src="./images/f000a563db2c785b97ea90a1a2695c1e.svg" alt=""></div>
+    
+  </div>
+</div>
+
+<div class="bg-black  mt-6" id="smarte">
+  <br>
+
+<div class="text-white text-5xl mx-8 mt-20 mb-10 lg:mx-28">
+  <h1 class="text">Smarter selling starts here</h1>
+  </div>
+  <br>
+  <div id="smarte">
+    <div class="built">
+<div id="tools" class="text-white  p-10" style="background-color: rgba(39, 38, 38, 0.396);border-radius: 12px;  ">
+<img src="./images/4f40535cf7d14b8acf660db59210cf5e.webp" alt="">
+<br>
+<h1 class="text-3xl">World's best checkout</h1>
+
+<p class="text-xl pt-3" style="color: #888;">Fast, flexible, and converts 15% better than other platforms, on average.</p>
+</div>
+
+<div id="tools" class="text-white   p-10" style="background-color: rgba(39, 38, 38, 0.396);border-radius: 12px; ">
+<img src="./images/528da6ade6449e40e8d6d06426934b7d.webp" alt="">
+<br>
+<h1 class="text-3xl">Built-in AI tools</h1>
+
+<p class="text-xl pt-3" style="color: #888;">Get more done with AI functionality that's built into every store.</p>
+</div>
+
+<div id="tools" class="text-white p-10 " style="background-color: rgba(39, 38, 38, 0.396);border-radius: 12px; ">
+<img src="./images/8f6a2d3265162c013e9b54753b2a3f0d.webp" alt="">
+<br>
+<h1 class="text-3xl">Fast, reliable hosting</h1>
+
+<p class="text-xl pt-3" style="color: #888;">Our 99.9% uptime keeps your store running smoothly, day and night.</p>
+</div>
+</div>
+<div class="text-white text-2xl w-4/5 mx-8 mt-7 lg:mx-28 text-3xl lg:w-3/5 ">
+  <h1 id="h2">Every Shopify plan comes with unlimited storage...and products, which means Shopify scales beautifully as your business grows.
+
+  </h1>
+  </div>
+
+<div class="mx-8 mt-8 pb-14  lg:mx-28">
+<h1 class="text-white text-xl lg:text-2xl">Forbes</h1>
+<span class="text-lg lg:text-xl" style="color: #888;">Janette Novak — Advisor</span>
+</div>
+
+  </div>
+
+<div style="background-color: rgb(215, 215, 215);">
+ 
+
+<br>
+<br>
+<div  class="flex flex-col  justify-center items-center  " >
+<h1 id="h2" class="text-5xl">Join millions growing with Shopify</h1>
+<br>
+<div class="field-2">
+  <input type="text" placeholder=" " required>
+  <label>Enter your email address </label>
+  <button id="btn"><a href="#" class="bg-black text-white p-4 rounded-3xl font-medium "> start free trial</a></button>
+</div>
+
+<p id="p" class="mt-3 mb-9" style="color: #888;">You agree to receive Shopify marketing emails.</p>
+</div>
+
+</div>
+
+<div class="bg-white">
+
+<div >
+  <h1 id="h2" class="text-5xl w-auto pt-28 pb-14 mx-8 lg:mx-28 xl:w-2/6">The global platform for commerce</h1>
+</div>
+<div id="column" class="flex justify-center gap-4 ">
+<div class="basis-2/5 pl-4 py-5 rounded-xl"  style=" background-color: rgb(215, 215, 215);">
+  <h1 id="h2" class="text-4xl">$1.1+tillion</h1>
+  <p id="p-text" class="text-xl pt-1.5" style="color: #888;" >Total sales through Shopify worldwide.</p>
+</div>
+<div class="basis-2/5 pl-4 py-5 rounded-xl"  style=" background-color: rgb(215, 215, 215);">
+  <h1 id="h2" class="text-4xl">175+ countries</h1>
+  <p id="p-text" class="text-xl pt-1.5" style="color: #888;" >With businesses powered by Shopify.</p>
+</div>
+
+</div>
+
+  <h1 id="h2" class="text-5xl w-auto pt-20 pb-14 mx-8 lg:mx-28 ">Build with help by your side</h1>
+
+<div id="phone" class="px-14 flex pb-8">
+
+
+
+<div class=" bg-white p-4" style=" flex: 0 1 30%;">
+<div id="headphone">
+<img class="block w-full max-w-[50px] h-auto pb-6" src="./icon/support.png" alt="" width="20%">
+</div>
+<h1 id="h2" class="text-4xl">24/7 support</h1>
+<p id="p-text" class="text-lg pt-1.5" style="color: #888;">Our support staff and virtual help assistant are here to help.</p>
+</div>
+<div class=" bg-white p-4" style=" flex: 0 1 30%;">
+<div id="headphone">
+<img class="block w-full max-w-[50px] h-auto pb-6" src="./icon/supplies.png" alt="" width="20%">
+</div>
+<h1 id="h2" class="text-4xl">16K+ apps</h1>
+<p id="p-text" class="text-lg pt-1.5" style="color: #888;">For whatever extra functionality your business might need.</p>
+</div>
+<div class=" bg-white p-4" style=" flex: 0 1 30%;">
+<div id="headphone">
+<img class="block w-full max-w-[50px] h-auto pb-6" src="./icon/customer-support.png" alt="" width="20%">
+</div>
+<h1 id="h2" class="text-4xl">Online courses</h1>
+<p id="p-text" class="text-lg pt-1.5" style="color: #888;">Lessons and tips from experts to help you succeed.</p>
+</div>
+<div class=" bg-white p-4" style=" flex: 0 1 30%;">
+<div id="headphone">
+<img class="block w-full max-w-[50px] h-auto pb-6" src="./icon/group.png" alt="" width="20%">
+</div>
+<h1 id="h2" class="text-4xl">Shopify Partners</h1>
+<p id="p-text" class="text-lg pt-1.5" style="color: #888;">Do more with commerce's largest network of partners.</p>
+</div>
+
+
+
+</div>
+
+</div>
+</div>
+
+
+<div class="bg-black ">
+
+  <h1 id="h2" class="text-5xl w-auto pt-28 pb-14 text-white mx-8 lg:mx-28  ">Frequently asked questions</h1>
+
+<div class="pb-12">
+
+
+  
+<div class="item  text-white w-11/12 md:w-10/12" style="background-color: rgb(0, 0, 0); margin: 0 auto; border-bottom: 2px solid  #888;">
+    <div  class="question flex justify-between py-7 cursor-pointer " style="transition:transform 0.5s ease;">
+      <span class="text-2xl " id="h1">How can I start my own online business?</span>
+<img  src="./icon/plus.png" alt="plus icon" class="plus w-full  h-auto object-contain transition:transform 0.5s ease;">    
+</div>
+    <div style="color: #888;" class="answer text-xl  pb-5"  >
+      <p>1. Find a business idea</p>
+      <p>2. Write your business plan</p>
+      <p>3. Secure financing to fund your business</p>
+      <p>4. Choose a business structure</p>
+      <p>5. Get federal and state tax ID numbers</p>
+      <p>6. Obtain a business license and permits</p>
+      <p>7. Open a business bank account</p>
+      <p>8. Get business insurance</p>
+      <p>9. Select your tools and software</p>
+      <p>10. Build your team</p>
+      <p>11. Market your business</p>
+    </div>
+  </div>
+<div class="item  text-white w-11/12 md:w-10/12" style="background-color: rgb(0, 0, 0); margin: 0 auto; border-bottom: 2px solid  #888;">
+    <div  class="question flex justify-between py-7 cursor-pointer " style="transition:transform 0.5s ease;">
+      <span class="text-2xl " id="h1">Can you start a business with no money?</span>
+<img  src="./icon/plus.png" alt="plus icon" class="plus w-full  h-auto object-contain transition:transform 0.5s ease;">    
+</div>
+    <div style="color: #888;" class="answer text-xl  pb-5"  >
+      <p>1. Tap into a skillset you have and use free tools</p>
+      <p>2. Save six months’ worth of expenses</p>
+      <p>3. Ask your family and friends for startup funds</p>
+      <p>4. Find out about local small business grants and funding opportunities</p>
+      <p>5. Apply for a small business loan</p>
+      <p>6. Look into potential angel investors</p>
+
+    </div>
+  </div>
+<div class="item  text-white w-11/12 md:w-10/12" style="background-color: rgb(0, 0, 0); margin: 0 auto; border-bottom: 2px solid  #888;">
+    <div  class="question flex justify-between py-7 cursor-pointer " style="transition:transform 0.5s ease;">
+      <span class="text-2xl " id="h1">When should you start a business?</span>
+<img  src="./icon/plus.png" alt="plus icon" class="plus w-full  h-auto object-contain transition:transform 0.5s ease;">    
+</div>
+    <div style="color: #888;" class="answer text-xl  pb-5 w-full lg:w-2/3"  >
+      <p>There’s never a specific right time to start a business. You should start a business when you have the time and attention to commit to it. However, there’s no problem with starting while you are still working another job.</p>
+    
+    </div>
+  </div>
+<div class="item  text-white w-11/12 md:w-10/12" style="background-color: rgb(0, 0, 0); margin: 0 auto; border-bottom: 2px solid  #888;">
+    <div  class="question flex justify-between py-7 cursor-pointer " style="transition:transform 0.5s ease;">
+      <span class="text-2xl " id="h1">How can I get a business license for my online store?</span>
+<img  src="./icon/plus.png" alt="plus icon" class="plus w-full  h-auto object-contain transition:transform 0.5s ease;">    
+</div>
+    <div style="color: #888;" class="answer text-xl  pb-5"  >
+      <p>1. Register your business</p>
+      <p>2. File for an employer identification number (EIN)</p>
+      <p>3. Acquire a federal business license or permit</p>
+      <p>4. Acquire state and municipal licenses</p>
+      <p>5. Renew your business license</p>
+      
+    </div>
+  </div>
+<div class="item  text-white w-11/12 md:w-10/12" style="background-color: rgb(0, 0, 0); margin: 0 auto; border-bottom: 2px solid  #888;">
+    <div  class="question flex justify-between py-7 cursor-pointer " style="transition:transform 0.5s ease;">
+      <span class="text-2xl " id="h1">What are the most successful small businesses?</span>
+<img  src="./icon/plus.png" alt="plus icon" class="plus w-full  h-auto object-contain transition:transform 0.5s ease;">    
+</div>
+    <div style="color: #888;" class="answer text-xl  pb-5"  >
+      <p>1. Dropshipping</p>
+      <p>2. Print on demand</p>
+      <p>3. Tax preparation and bookkeeping</p>
+      <p>4. Handmade products</p>
+      <p>5. Digital products</p>
+      <p>6. Photography</p>
+      <p>7. Video games</p>
+      <p>8. Self-published author</p>
+      <p>9. Pet product retailer</p>
+      <p>10. Thrifting</p>
+      
+    </div>
+  </div>
+<div class="item  text-white w-11/12 md:w-10/12" style="background-color: rgb(0, 0, 0); margin: 0 auto; border-bottom: 2px solid  #888;">
+    <div  class="question flex justify-between py-7 cursor-pointer " style="transition:transform 0.5s ease;">
+      <span class="text-2xl " id="h1">Can you start a business with no money?</span>
+<img  src="./icon/plus.png" alt="plus icon" class="plus w-full  h-auto object-contain transition:transform 0.5s ease;">    
+</div>
+    <div style="color: #888;" class="answer text-xl  pb-5 w-full sm:w-9/12"  >
+      <p>Shopify is a complete commerce platform that lets you start, grow, and manage an online boutique and business.</p>
+      <br>
+      <p>With Shopify, you can:</p>
+      <br>
+      <ul class="list-disc pl-6">
+        <li>Create and customize an online store</li>
+        <li>Sell in multiple places, including web, mobile, social media, online marketplaces, brick-and-mortar locations, and pop-up shops</li>
+        <li>Manage products, inventory, payments, and shipping</li>
+      </ul>
+      <br>
+      <p>Shopify is completely cloud-based and hosted, which means you don't have to worry about upgrading or maintaining software or web servers. This gives you the flexibility to access and run your business from almost anywhere, including your mobile device.</p>
+    </div>
+  </div>
+
+
+
+
+
+
+</div>
+
+</div>
+
+<div style="background-color: rgb(215, 215, 215);">
+ 
+
+<br>
+<br>
+<div  class="flex flex-col  justify-center items-center  " >
+<h1 id="h2" class="text-5xl">Your ideas. Our platform.</h1>
+<br>
+<div class="field-2">
+  <input type="text" placeholder=" " required>
+  <label>Enter your email address </label>
+  <button id="btn"><a href="#" class="bg-black text-white p-4 rounded-3xl font-medium "> start free trial</a></button>
+</div>
+
+<p id="p" class="mt-3 mb-9" style="color: #888;">You agree to receive Shopify marketing emails.</p>
+</div>
+
+</div>
+
+<div class="bg-black  ">
+
+  <div class="final flex justify-between py-5 px-10">
+<a href="#" class="inline-block pt-4">
+  <img 
+    src="./icon/shopify.png" 
+    alt="Shopify Logo" 
+    class="block w-full max-w-[50px] h-auto pb-6"
+  >
+</a><div id="work" class=" text-white pt-8 flex block gap-8 flex-wrap" >
+<a href="#" class="flex" >Pakistani|English</a>
+<a href="#" id="team" class="flex "  >Terms of service</a>
+<a href="#" id="team" class="flex "  >Privacy Policy</a>
+<a href="#" id="team" class="flex "  >Sitemap</a>
+<a href="#" id="team" class="flex "  >Your Privacy Choices</a>
+
+
+</div>
+  </div>
+
+
+</div>
+
+<script>
+
+const items = document.querySelectorAll(".item");
+
+items.forEach(item => {
+item.querySelector(".question").addEventListener("click", ()=> {
+
+item.classList.toggle("active");
+
+});
+
+});
+
+
+
+const icon = document.getElementById("show");
+
+let clicked = false;
+let rotation = 0;
+
+icon.addEventListener("click", ()=>{
+
+    rotation += 180;
+
+    icon.style.transform = `rotate(${rotation}deg)`;
+
+    setTimeout(()=>{
+
+        if(!clicked){
+            icon.src = "./icon/minus.png";
+        }else{
+            icon.src = "./icon/add.png";
+        }
+
+        clicked = !clicked;
+
+    },250);
+
+});
+
+
+   const me = document.querySelectorAll(".item");
+
+   me.forEach(item => {
+        const question = item.querySelector(".question");
+        const icon = item.querySelector(".icon");
+
+        question.addEventListener("click", () => {
+            const isActive = item.classList.contains("active");
+
+            
+            me.forEach(i => {
+                i.classList.remove("active");
+                i.querySelector(".icon").src = "./icon/add.png";
+            });
+
+           
+            if (!isActive) {
+                item.classList.add("active");
+                
+                
+                setTimeout(() => {
+                    icon.src = "./icon/minus.png";
+                }, 300);
+            } else {
+               
+                setTimeout(() => {
+                    icon.src = "./icon/add.png";
+                }, 300);
+            }
+        });
+    });
+
+
+</script>
+
+</body>
+</html>
